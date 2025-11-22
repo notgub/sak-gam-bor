@@ -1,0 +1,11 @@
+[
+  { "word": "กึ๊ดเติงหา", "meaning": "คิดถึง", "tts": "/audio/good-teung.mp3" },
+  { "word": "ยะหา", "meaning": "ทำอะไร", "tts": "/audio/yaha.mp3" },
+  { "word": "ฮ่วมกั๋น", "meaning": "ด้วยกัน", "tts": "/audio/huam-gan.mp3" },
+  {
+    "word": "ไปแอ่วกั๋น",
+    "meaning": "ไปเที่ยวกัน",
+    "tts": "/audio/pai-aew-gan.mp3"
+  },
+  { "word": "ลำแต๊ ๆ", "meaning": "อร่อยมาก", "tts": "/audio/lam-tae.mp3" }
+]
